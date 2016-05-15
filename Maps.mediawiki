@@ -174,8 +174,8 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo Real P3'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 4F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo P4'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo Real P4'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 5F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo P5'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo Real P5'''
 |}
