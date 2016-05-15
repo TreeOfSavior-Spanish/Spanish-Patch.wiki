@@ -3,82 +3,82 @@
 !style="border: 1px solid #2b4c6a; background-color:#5799d4; height: 17px; color: white;" | Español
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Territory'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Territorio Real'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Grand Forest Region'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Gran Región Forestal'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Fedimian Territory'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Territorio de Fedimian'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Romuvan Sanctum'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Santuario de Romuvan'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Klaipeda District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Distrito de Klaipeda'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Star-lit Lake Area'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Área del Lago del Firmamento '''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Kaliss Province'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Provincia de Kaliss'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Fedimian'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fedimian'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Klaipeda'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Klaipeda'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Highlander Master's Training Hall'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sala de Entrenamiento del Maestro Montaraz'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bokor Mama's House'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Casa de Madre Bokor'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Pyromancer Master's Lab'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Laboratorio del Maestro Piromántico'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Mercenary Post'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Puesto de Mercenarios'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''West Siauliai Woods'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque Oeste de Siauliai'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''East Siauliai Woods'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque Este de Siauliai'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Miners' Village'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Pueblo Minero'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine 1F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mina de cristal P1'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine 2F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mina de cristal P2'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine 3F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mina de cristal P3'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Silverstream Gorge'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cañoñ del Buscador de Plata'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Leaf Veil Plateau'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''- '''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Emerald Bluffs'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Riscos Esmeralda'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Fallen Tree Garden'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Jardín del Árbol Caído'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Tenet Chapel B1'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Capilla de Tenet S1'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Tenet Chapel 1F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Capilla de Tenet P1'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Tenet Chapel 2F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Capilla de Tenet P2'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Grass Brookside'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
@@ -87,22 +87,22 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Indigo Trees Plateau'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta de Árboles Índigo'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Seventune Mesa'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Entrance of Kateen Forest'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Entrada al Bosque de Kateen'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Gleamy Burial Ground'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine Lot 2 - 1F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Segmento de la Mina de Cristal 2 - P1'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine Lot 2 - 2F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Segmento de la Mina de Cristal 2 - P2'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Beadshine Fountain'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
