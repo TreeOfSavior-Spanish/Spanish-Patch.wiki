@@ -1,0 +1,181 @@
+{|class="wikitable" style="width: 400px; background:transparent; "
+!style="border: 1px solid #2b4c6a; background-color:#5799d4; height: 17px; color: white;" | Inglés
+!style="border: 1px solid #2b4c6a; background-color:#5799d4; height: 17px; color: white;" | Español
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Territory'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Grand Forest Region'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fedimian Territory'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Romuvan Sanctum'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Klaipeda District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Star-lit Lake Area'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Kaliss Province'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fedimian'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Klaipeda'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Highlander Master's Training Hall'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bokor Mama's House'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Pyromancer Master's Lab'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mercenary Post'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''West Siauliai Woods'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''East Siauliai Woods'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Miners' Village'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine 1F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine 2F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine 3F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Silverstream Gorge'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Leaf Veil Plateau'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Emerald Bluffs'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fallen Tree Garden'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Tenet Chapel B1'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Tenet Chapel 1F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Tenet Chapel 2F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Grass Brookside'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Rhombuspaving Dale'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Indigo Trees Plateau'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Seventune Mesa'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Entrance of Kateen Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Gleamy Burial Ground'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine Lot 2 - 1F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine Lot 2 - 2F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Beadshine Fountain'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Forgotten Port'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Faultline'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Greatroot Plain'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Woods of Attatched Bridge'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Rainbow Pond'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Top Grip Peak'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Gate Route'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Spineheart Dale'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fallen Worry Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Soul Peak'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sunset Flag Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Gateway of Great King'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Broken Pillar Canyon'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Overlong Bridge Valley'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Stone Pole Platform'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Awaiting Stone Bridge'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Dense Mist Plateau'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Plateau of Rex'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Overlooking Crossroads'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 1F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 2F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 3F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 4F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 5F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|}
