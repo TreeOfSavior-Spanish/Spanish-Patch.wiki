@@ -108,52 +108,52 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Forgotten Port'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Puerto Olvidado'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Faultline'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Greatroot Plain'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Llanura de Gran Raíz'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Woods of Attatched Bridge'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque del Puente Ligado'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Rainbow Pond'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Estanque Arcoiris'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Top Grip Peak'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Gate Route'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Ruta de entrada'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Spineheart Dale'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Dale Corazón de espinas'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Fallen Worry Forest'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Soul Peak'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Pico del Alma'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Sunset Flag Forest'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de la Bandera del Ocaso'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Gateway of Great King'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Salida del Gran Rey'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Broken Pillar Canyon'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cañoñ del Pilar Quebrado'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Overlong Bridge Valley'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Stone Pole Platform'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Plataforma de la Lanza de Piedra'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Awaiting Stone Bridge'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Puente de Piedra de la Espera'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Dense Mist Plateau'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
@@ -162,20 +162,20 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Overlooking Crossroads'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Vistas a la Encrucijada'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 1F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo Real P1'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 2F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo Real P2'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 3F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo Real P3'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 4F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo P4'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 5F'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo P5'''
 |}
