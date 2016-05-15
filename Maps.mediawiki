@@ -60,7 +60,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Mina de cristal P3'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Silverstream Gorge'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cañon del Buscador de Plata'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cañón del Buscador de Plata'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Leaf Veil Plateau'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''- '''
