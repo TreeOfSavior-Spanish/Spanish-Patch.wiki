@@ -183,7 +183,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo Real P5'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''High Crooked Road'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Ruta con muchas Curvas(?)'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Ruta con muchas Curvas(?) - Camino Retorcido (?)'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Goddess' Ancient Garden'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Jardín Antiguo de la Diosa'''
