@@ -1,3 +1,4 @@
+[https://github.com/Treeofsavior/EnglishTranslation/wiki/2.2.%20Map Mapas en koreano]
 {|class="wikitable" style="width: 400px; background:transparent; "
 !style="border: 1px solid #2b4c6a; background-color:#5799d4; height: 17px; color: white;" | Inglés
 !style="border: 1px solid #2b4c6a; background-color:#5799d4; height: 17px; color: white;" | Español
@@ -114,7 +115,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Greatroot Plain'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Llanura de Gran Raíz'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Llanura de la Gran Raíz'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Woods of Attatched Bridge'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque del Puente Ligado'''
@@ -178,4 +179,58 @@
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Royal Mausoleum 5F'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Mausoleo Real P5'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''High Crooked Road'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Goddess' Ancient Garden'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Remaining Tree Dale'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Brook'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mage Tower 1F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mage Tower 2F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mage Tower 3F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mage Tower 4F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mage Tower 5F'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Starving Demon's Way'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Rayfallen Land'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Scattered Stairway'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Purple Tree Fault Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Intersection of Pretense'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Main Chamber'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Grand Corridor'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Penitence Route of Cathedral'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sanctuary'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |}
