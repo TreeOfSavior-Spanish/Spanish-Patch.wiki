@@ -1,4 +1,6 @@
 [https://github.com/Treeofsavior/EnglishTranslation/wiki/2.2.%20Map Mapas en koreano]
+
+==Mapas==
 {|class="wikitable" style="width: 400px; background:transparent; "
 !style="border: 1px solid #2b4c6a; background-color:#5799d4; height: 17px; color: white;" | Inglés
 !style="border: 1px solid #2b4c6a; background-color:#5799d4; height: 17px; color: white;" | Español
