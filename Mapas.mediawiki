@@ -247,4 +247,19 @@
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Water Tree-song Forest'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de la Canción del Árbol Acuático'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Square of Lament'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Plaza de los Lamentos'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Deserted Market'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mercado Abandonado'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Ruklys Street'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Calle Ruklys'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Downtown Street'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Calle Central'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |}
