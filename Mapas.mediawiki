@@ -237,4 +237,13 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Santuario'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Spring Light Wood'''
-|}
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de Luz Primaveral'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Swaying Arable Land'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Tierra Cultivable Equilibrada'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Three Brooks Wood'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de los Tres Arroyos'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Water Tree-song Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de la Canción del Árbol Acuático'''
