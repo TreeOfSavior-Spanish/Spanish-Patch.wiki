@@ -235,5 +235,6 @@
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Sanctuary'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Santuario'''
+|-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Spring Light Wood'''
 |}
