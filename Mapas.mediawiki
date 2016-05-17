@@ -219,7 +219,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Escalera Diseminada'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Purple Tree Fault Forest'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de los Árboles Morados Culpables'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de los Árboles Morados Culpables - ¿¿Arboles Morados del Bosque Culpable??'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Intersection of Pretense'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Intersección de la Arrogancia'''
