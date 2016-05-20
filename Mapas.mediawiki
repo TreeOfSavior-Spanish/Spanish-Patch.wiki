@@ -263,30 +263,30 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Distrito Interior Enceinte'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sentry Bailey'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Muralla de los Centinelas'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Drill Ground of Confliction'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Campo de Entrenamiento para el Conflicto'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Resident Quarter'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cuarto Residencial'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Storage Quarter'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cuarto de Almacenamiento'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Forked Combat Boulevard'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bulevar de Combate Bifurcado'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Skyweary Mesa'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta Cielofatigado''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Grand Isolated Mesa'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Gran Meseta Aislada'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Relaxed Penal Colony'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Colonia Penitenciaria Calmada'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Skyscraper Cliff'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Acantilado Rascacielos'''
 |}
