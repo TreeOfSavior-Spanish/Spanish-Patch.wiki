@@ -289,4 +289,34 @@
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Skyscraper Cliff'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Acantilado Rascacielos'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Steel Heights'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Alturas Metálicas'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Reception Room of Slaughterer'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sala de Recepción del Asesino'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sacristy of Souls'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sacristía de Almas'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Solitary Cells of Soul Fission'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cápsulas de Fisión de Almas'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Workshop of Soul Fusion'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Taller de Fusión de Almas'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Torture Room of Souls'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sala de Tortura de Almas'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Deep Indigo Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Profundidades del Bosque Índigo'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Flowerless Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque sin Flores'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Layered Rock Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de Roca Estratificada'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bended Streamlet Location'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |}
