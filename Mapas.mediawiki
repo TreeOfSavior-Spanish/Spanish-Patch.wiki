@@ -66,7 +66,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Cañón del Buscador de Plata'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Leaf Veil Plateau'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''- '''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta Velo de Hojas '''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Emerald Bluffs'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Riscos Esmeralda'''
@@ -99,7 +99,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Entrada al Bosque de Kateen'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Gleamy Burial Ground'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cementerio Gleamy'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine Lot 2 - 1F'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Segmento de la Mina de Cristal 2 - P1'''
@@ -108,7 +108,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Segmento de la Mina de Cristal 2 - P2'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Beadshine Fountain'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fuente Brilloperláceo'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Forgotten Port'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Puerto Olvidado'''
@@ -150,7 +150,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Cañón del Pilar Quebrado'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Overlong Bridge Valley'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Valle Puentelargo'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Stone Pole Platform'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Plataforma de la Lanza de Piedra'''
@@ -159,10 +159,10 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Puente de Piedra de la Espera'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Dense Mist Plateau'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta Niebladensa'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Plateau of Rex'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta de Rex'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Overlooking Crossroads'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Vistas a la Encrucijada'''
@@ -192,7 +192,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Brook'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Arroyo de Cristal'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Mage Tower 1F'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Torre del Mago P1'''
@@ -261,5 +261,5 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Calle Central'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Inner Enceinte District'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Distrito Interior Enceinte'''
 |}
