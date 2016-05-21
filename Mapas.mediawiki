@@ -270,10 +270,10 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Campo de Entrenamiento para el Conflicto'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Resident Quarter'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cuarto Residencial'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Residencia del Cuartel'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Storage Quarter'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cuarto de Almacenamiento'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Almacén del Cuartel'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Forked Combat Boulevard'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bulevar de Combate Bifurcado'''
