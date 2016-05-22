@@ -87,13 +87,13 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Rivera Frondosa'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Rhombuspaving Dale'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Villa Rhombuspaving'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Indigo Trees Plateau'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta de Árboles Índigo'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Seventune Mesa'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta Seventune'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Entrance of Kateen Forest'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Entrada al Bosque de Kateen'''
@@ -132,10 +132,10 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Ruta de entrada'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Spineheart Dale'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Dale Corazón de espinas'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Villa Corazónespinado''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Fallen Worry Forest'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de la Preocuupación Caida'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Soul Peak'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Pico del Alma'''
@@ -189,7 +189,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Jardín Antiguo de la Diosa'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Remaining Tree Dale'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Villa del Árbol Restante'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Brook'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Arroyo de Cristal'''
@@ -351,7 +351,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Poslinkis Forest'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque Poslinkis'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Saknis Plains'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Llanuras Saknis'''
