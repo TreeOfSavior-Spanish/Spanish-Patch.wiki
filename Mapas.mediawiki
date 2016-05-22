@@ -83,8 +83,8 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Tenet Chapel 2F'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Capilla de Tenet P2'''
 |-
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Grass Brookside'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Grassy Brookside'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Rivera Frondosa'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Rhombuspaving Dale'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
