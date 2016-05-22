@@ -51,7 +51,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque Este de Siauliai'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Miners' Village'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Pueblo Minero'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Aldea Minera'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Crystal Mine 1F'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Mina de cristal P1'''
