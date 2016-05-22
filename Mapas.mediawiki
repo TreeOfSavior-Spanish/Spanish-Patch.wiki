@@ -319,4 +319,64 @@
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bended Streamlet Location'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Secret Room'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Habitación Secreta'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Arrow Road'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bladelight Basin'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Veja Ravine'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Vieta gorge'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cobalt Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de Cobalto'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Septyni Glen'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Owl Burial Ground'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cementerio del Búho'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Karolis Fountain'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fuente Karolis'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Paupys Port'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Poslinkis Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Saknis Plains'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Llanuras Saknis'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Lemprasa Pond'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Kule Peak'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Pico Kule'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sirdgela Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque Sirdgela'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Kvailas Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque Kvailas'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Dvasia Peak'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Pico Dvasia'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Ramstis Ridge'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Akmens Ridge'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Tiltas Valley'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Valle Tiltas'''
 |}
