@@ -144,7 +144,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de la Bandera del Ocaso'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Gateway of Great King'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Salida del Gran Rey'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Pasarela del Gran Rey'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Broken Pillar Canyon'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Cañón del Pilar Quebrado'''
