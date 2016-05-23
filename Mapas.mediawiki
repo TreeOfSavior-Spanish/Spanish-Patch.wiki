@@ -210,7 +210,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Torre del Mago P5'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Starving Demon's Way'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Camino del Demonio Famélico'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Vía del Demonio Hambriento'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Rayfallen Land'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Tierras de Impactos de Rayos'''
