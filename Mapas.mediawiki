@@ -33,13 +33,13 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Klaipeda'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Highlander Master's Training Hall'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sala de Entrenamiento del Maestro Montaraz'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sala de Entrenamiento del Maestre Montaraz'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bokor Mama's House'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Casa de la Madre Bokor'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Pyromancer Master's Lab'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Laboratorio del Maestro Piromántico'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Laboratorio del Maestre Piromántico'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Mercenary Post'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Puesto de Mercenarios'''
