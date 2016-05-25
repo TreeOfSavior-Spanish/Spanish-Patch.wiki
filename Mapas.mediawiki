@@ -327,7 +327,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Camino de la Flecha'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bladelight Basin'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Cuenca Hoja Ligera'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Veja Ravine'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Barranco Veja'''
