@@ -22,4 +22,40 @@
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Sparnas'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mirtis'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Specter'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Espectro'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Specter Monarch'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Espectro del Monarca'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Yekub'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''GlassMole'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''VidrioTopo'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Corrupted Statue'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Estatua Corrupta'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Deadborn'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Nonato'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Sequoia'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Secoya'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''RytaSwort'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Iltiswort'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mushwort'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bramble'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Zarza'''
 |}
