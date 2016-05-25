@@ -6,7 +6,7 @@
 !style="border: 1px solid #2b4c6a; background-color:#5799d4; height: 17px; color: white;" | Español
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Poata'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | ''' = '''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Wood Spirit'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Espíritu de Madera'''
