@@ -9,16 +9,16 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Wood Spirit'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Espíritu de Madera'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Golem'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Golen'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Vubbe Warrior'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Guerrero Vubbe'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Bebraspion'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Castorpión'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Sparnas'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''-'''
