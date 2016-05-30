@@ -379,4 +379,55 @@
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Tiltas Valley'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Valle Tiltas'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Rukas Plateau'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta Rukas'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Zachariel Crossroads'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Encrucijada Zachariel'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Stele Road'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Camino Stele'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Escanciu Village'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Aldea Escanciu'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fedimian Suburbs'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Suburbios de Fedimian'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Pilgrim Path'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Senda Pilgrim'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Altary Way'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Camino Altary'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Forest of Prayer'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque de la Plegaria'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Apsimesti Crossroads'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Encrucijada Apsimesti'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Uskis Arable Land'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Terreno Cultivable Uskis'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Vilna Forest'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bosque Vilna'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Bee Farm'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Granja de Abejas'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Verkti Square'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Plaza Verkti'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Roxona Marketplace'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mercado Roxona'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fortress Battle Field of the earth'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Fortaleza del Campo de Batalla de la tierra'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Ibre Plateau'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta Ibre'''
+|-
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Grand Yard Mesa'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mesa de Gran Superfície'''
 |}
