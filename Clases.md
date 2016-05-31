@@ -1,5 +1,5 @@
-| 	Korean	| 	English	| 
-| 	--------	| 	--------	| 
+| 	Korean	| 	English	|  	Español	| 
+| 	--------	| 	--------	|  	--------	| 
 | 	소드맨	| 	Swordsman	| 
 | 	하이랜더	| 	Highlander	| 
 | 	펠타스타	| 	Peltasta	| 
