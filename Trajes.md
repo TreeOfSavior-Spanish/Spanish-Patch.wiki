@@ -1,6 +1,6 @@
-####Costume
-| 	Korean	| 	English	| 
-| 	--------	| 	--------	| 
+####Trajes
+| 	Korean	| 	English	| 	Español	| 
+| 	--------	| 	--------	| 	--------	| 
 | 	하이랜더 코스튬	| 	Highlander Costume	| 
 | 	펠타스타 코스튬	| 	Peltasta Costume	| 
 | 	하플라이트 코스튬	| 	Hoplite Costume	| 
