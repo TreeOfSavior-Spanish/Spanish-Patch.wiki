@@ -1,6 +1,6 @@
-####Companion
-| 	Korean	| 	English	| 
-| 	--------	| 	--------	| 
+####Compañero
+| 	Korean	| 	English	| 	Español	| 
+| 	--------	| 	--------	| 	--------	| 
 | 	컴패니언 코트	| 	Companion	| 
 | 	컴패니언 퀼트 코트	| 	Companion Quilt Coat	| 
 | 	컴패니언 헤비 퀼트 코트	| 	Companion Heavy Quilt Coat	| 
