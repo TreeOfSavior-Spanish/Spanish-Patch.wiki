@@ -1,1 +1,2 @@
-You may use the terms in the reference category for your convenience when translating. We hope this will help in uniformity of the terms used in translations.
+Todo lo aquí usado es traducido de los datos de IMC. 
+https://github.com/Treeofsavior/EnglishTranslation
