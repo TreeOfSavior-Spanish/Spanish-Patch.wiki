@@ -1,5 +1,5 @@
-| 	Korean	| 	English	| 
-| 	--------	| 	--------	| 
+| 	Korean	| 	English	|  	Español	| 
+| 	--------	| 	--------	| 	--------	| 
 | 	포아타	| 	Poata	| 
 | 	나무정령	| 	Wood Spirit	| 
 | 	골렘	| 	Golem	| 
