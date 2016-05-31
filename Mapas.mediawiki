@@ -387,7 +387,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Encrucijada Zachariel'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Stele Road'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Camino Stele'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Camino Estela'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Escanciu Village'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Aldea Escanciu'''
@@ -396,7 +396,7 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Suburbios de Fedimian'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Pilgrim Path'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Senda Pilgrim'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Ruta del Peregrino'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Altary Way'''
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Camino Altary'''
@@ -429,5 +429,5 @@
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Meseta Ibre'''
 |-
 |style="border: 1px solid #2b4c6a; text-align:center;" | '''Grand Yard Mesa'''
-|style="border: 1px solid #2b4c6a; text-align:center;" | '''Mesa de Gran Superfície'''
+|style="border: 1px solid #2b4c6a; text-align:center;" | '''Gran Patio de la Colina'''
 |}
