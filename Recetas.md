@@ -1,7 +1,7 @@
-####Recipe				
+####Recetas				
 				
-| 	Korean	| 	English	| 
-| 	--------	| 	--------	| 
+| 	Korean	| 	English	|  	Español	| 
+| 	--------	| 	--------	|  	--------	| 
 | 	제작서-파이로스톤	| 	Recipe-Pyrostone	| 
 | 	제작서-크리오스톤	| 	Recipe-Cryostone	| 
 | 	제작서-글라디우스	| 	Recipe-Gladius	| 
