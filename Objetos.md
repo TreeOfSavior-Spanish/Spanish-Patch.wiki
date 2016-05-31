@@ -1,7 +1,7 @@
-####Item				
+####Objetos				
 				
-| 	Korean	| 	English	| 
-| 	--------	| 	--------	| 
+| 	Korean	| 	English	| 	Español	| 
+| 	--------	| 	--------	|  	--------	| 
 | 	작은 HP포션	| 	Small HP Potion	| 
 | 	HP포션	| 	HP Potion	| 
 | 	큰 HP포션	| 	Big HP Potion	| 
