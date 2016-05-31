@@ -1,7 +1,7 @@
-####Equipment			
+####Equipamiento			
 			
-| 	Korean	| 	English
-| 	--------	| 	--------
+| 	Korean	| 	English	| 	Español
+| 	--------	| 	--------	| 	--------
 | 	무르밀로 헬멧	| 	Murmillo Helmet
 | 	붉은 암밴드	| 	Red Armband
 | 	매듭진 암밴드	| 	Knotted Armband
