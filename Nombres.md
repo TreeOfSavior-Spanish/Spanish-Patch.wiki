@@ -1,6 +1,6 @@
-####Other Names
-| 	Korean	| 	English	| 
-| 	--------	| 	--------	| 
+####Otros nombres
+| 	Korean	| 	English	|  	Español	| 
+| 	--------	| 	--------	| 	--------	| 
 | 	라이마	| 	Laima	| 
 | 	가비아	| 	Gabija	| 
 | 	사울레	| 	Saule	| 
